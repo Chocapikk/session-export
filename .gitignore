@@ -1,0 +1,9 @@
+/export/
+/session-export
+dist/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+__pycache__/
+.venv/
+*.local.md
