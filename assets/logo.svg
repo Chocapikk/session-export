@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="session-export logo">
+  <rect width="256" height="256" rx="48" fill="#0d0b14"/>
+  <!-- a speech bubble: ciphertext noise on the left resolves into readable lines on the right -->
+  <path d="M52 40h152a20 20 0 0 1 20 20v104a20 20 0 0 1-20 20H112l-40 36v-36H52a20 20 0 0 1-20-20V60a20 20 0 0 1 20-20z" fill="none" stroke="#f4ede1" stroke-width="10" stroke-linejoin="round"/>
+  <rect x="54" y="73" width="14" height="14" rx="3" fill="#f4ede1" opacity="1.0"/>
+  <rect x="72" y="73" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.45"/>
+  <rect x="90" y="77" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.7"/>
+  <rect x="108" y="68" width="14" height="14" rx="3" fill="#ff5a4f" opacity="1.0"/>
+  <rect x="128" y="68" width="74" height="14" rx="7" fill="#f4ede1"/>
+  <rect x="54" y="96" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.45"/>
+  <rect x="72" y="114" width="14" height="14" rx="3" fill="#ff5a4f" opacity="1.0"/>
+  <rect x="90" y="96" width="14" height="14" rx="3" fill="#ff5a4f" opacity="1.0"/>
+  <rect x="110" y="105" width="66" height="14" rx="7" fill="#f4ede1"/>
+  <rect x="54" y="133" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.45"/>
+  <rect x="72" y="137" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.45"/>
+  <rect x="90" y="133" width="14" height="14" rx="3" fill="#ff5a4f" opacity="1.0"/>
+  <rect x="108" y="133" width="14" height="14" rx="3" fill="#ff5a4f" opacity="0.7"/>
+  <rect x="126" y="142" width="14" height="14" rx="3" fill="#ff5a4f" opacity="1.0"/>
+  <rect x="146" y="142" width="56" height="14" rx="7" fill="#f4ede1"/>
+</svg>
